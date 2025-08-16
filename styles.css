@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #1e1e2f; 
+  color: #f0f0f0;           
+  line-height: 1.6;
+}
+
+#title {
+  text-align: center;
+  font-size: 30px;
+  margin-top: 30px;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+#description {
+  text-align: center;
+  font-size: 16px;
+  margin-bottom: 30px;
+  color: #bbbbbb;
+}
+
+#survey-form {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #2a2a3d;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#survey-form:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.7);
+}
+
+#survey-form label,
+#survey-form fieldset,
+#survey-form textarea,
+#survey-form select,
+#survey-form button {
+  display: block;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+#survey-form input[type="text"],
+#survey-form input[type="email"],
+#survey-form input[type="number"],
+#survey-form select,
+#survey-form textarea {
+  width: 100%;
+  padding: 12px 15px;
+  font-size: 16px;
+  border: 1px solid #555;
+  border-radius: 6px;
+  background-color: #1e1e2f;
+  color: #f0f0f0;
+  outline: none;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+#survey-form input:focus,
+#survey-form select:focus,
+#survey-form textarea:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 8px #4a90e2;
+}
+
+#survey-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+#survey-form button {
+  width: 100%;
+  padding: 14px;
+  font-size: 18px;
+  background-color: #4a90e2;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+#survey-form button:hover {
+  background-color: #357ab8;
+  transform: translateY(-2px);
+}
+
+#survey-form fieldset {
+  border: 1px solid #555;
+  border-radius: 8px;
+  padding: 15px 20px;
+}
+
+#survey-form legend {
+  font-weight: bold;
+  color: #f0f0f0;
+  padding: 0 5px;
+}
+
+#survey-form input[type="radio"],
+#survey-form input[type="checkbox"] {
+  margin-right: 10px;
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+#survey-form input[type="radio"]:hover,
+#survey-form input[type="checkbox"]:hover {
+  accent-color: #4a90e2;
+}
+
+@media (max-width: 600px) {
+  #survey-form {
+    padding: 20px;
+    margin: 20px 10px;
+  }
+
+  #title {
+    font-size: 24px;
+  }
+
+  #description {
+    font-size: 14px;
+  }
+
+  #survey-form input,
+  #survey-form select,
+  #survey-form textarea,
+  #survey-form button {
+    font-size: 15px;
+  }
+}

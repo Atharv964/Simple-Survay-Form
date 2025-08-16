@@ -1,0 +1,91 @@
+<!Doctype html>
+<html lang="eng">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Survay Form</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <h1 id="title">Simple Syrvey Form</h1>
+    <p id="description">Please fill out this short survey. Your feedback will help us improve.</p>
+
+    <form id="survey-form">
+
+      <label id="name-label" for="name">Name:
+        <input id="name" value="name" type="text" placeholder="Enter your name" required>
+      </label>
+
+      <label id="email-label" for="email">Email:
+        <input id="email" value="email" type="email" placeholder="Enter your email" required>
+      </label>
+
+      <label id="number-label" for="number">Age(optional):
+        <input id="number" value="number" type="number" min="14" max="100" placeholder="Age"> 
+      </label>
+
+      <label for="dropdown">How do you know about us:
+        <select id="dropdown">
+          <option>Select from the following</option>
+          <option>social media</option>
+          <option>friend</option>
+          <option>collage or work</option>
+        </select>
+      </label>
+
+      <fieldset>
+        <legend>Are you satisfied with our Services</legend>
+
+        <label for="verysatisfied">
+        <input id="verysatisfied" name="satisfaction" type="radio" value="verySatisfied" required>
+        Very Satisfied
+      </label>
+      <label for="satisfied">
+        <input id="satisfied" name="satisfaction" type="radio" value="satisfied">
+        Satisfied
+      </label>
+      <label for="neutral">
+        <input id="neutral" name="satisfaction" type="radio" value="neutral">
+        Neutral
+      </label>
+      <label for="poor">
+        <input id="poor" name="satisfaction" type="radio" value="poor">
+        Poor
+      </label>
+      </fieldset>
+      
+      
+
+      <p>Select the Domain from the following:</p>
+      <label for="frontend">
+        <input type="checkbox" id="frontend" value="frontend">
+        Frontend Developement
+      </label>
+      <label for="backend">
+        <input type="checkbox" id="backend" value="backend">
+        Backend Developement
+      </label>
+      <label for="fullstack">
+        <input type="checkbox" id="fullstack" value="fullstack">
+        Fullstack Developement
+      </label>
+      <label for="cpp">
+        <input type="checkbox" id="cpp" value="cpp">
+        C++
+      </label>
+      <label for="dsa">
+        <input type="checkbox" id="dsa" value="dsa">
+        Data Structure and Algorithm
+      </label>
+
+      <p>Any Suggestions?</p><br>
+      <textarea name="suggestion" placeholder="Enter your suggesstions here"></textarea>
+
+      <button type="submit" id="submit">Submit</button>
+
+
+
+    </form>
+  </body>
+</html>
